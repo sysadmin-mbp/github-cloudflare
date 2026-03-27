@@ -1,0 +1,5 @@
+{
+  "name": "GitHub to Cloudflare Pages Flow",
+  "description": "An interactive visualization of the deployment pipeline from GitHub to Cloudflare Pages.",
+  "requestFramePermissions": []
+}
